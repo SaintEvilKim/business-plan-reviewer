@@ -132,6 +132,20 @@ python -m unittest discover -s tests -v
 
 MIT
 
+## English
+
+A Korean-language Claude skill that reviews a drafted Korean government grant business plan from a reviewer's point of view. It checks the plan against the call's evaluation criteria and form questions, and does not assign scores when the call publishes no scoring table.
+
+- Question-by-question check against the application form, matched by question title
+- Separates facts, plans, estimates, and unverified claims; flags numbers without a source, base year, range, or unit
+- Flags common risk patterns and lists likely questions for the presentation round
+- Paste-ready revision text, prioritized by what was actually counted in the draft
+- Ends by stating how much was checked, how many issues were found, and what was not checked
+
+Install as a Claude Code plugin (`/plugin marketplace add SaintEvilKim/claude-skills`, then `/plugin install business-plan-reviewer@saintevilkim-skills`), with `python install.py` for Claude Code, or build a zip for claude.ai with `python tools/build_zip.py`.
+
+The skill instructions and outputs are in Korean. MIT licensed.
+
 ---
 
 **English summary.** A Claude skill that reviews a finished Korean government grant business plan from a judge's point of view before you submit it: checks every question against the official evaluation items, flags facts mixed with plans, unsourced or inconsistent numbers, risky claims, and the submission package, and drafts likely presentation questions and copy-ready fixes. It never invents scores, probabilities, or grades without an official scoring table. For writing a plan from scratch, see [oh-my-jiwon](https://github.com/SaintEvilKim/oh-my-jiwon).
