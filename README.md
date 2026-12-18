@@ -88,6 +88,17 @@ python install.py
 
 스킬 폴더가 `~/.claude/skills/business-plan-reviewer/`로 복사되고, 그 폴더에 설치 영수증(`설치영수증.json`)이 남습니다. 설치가 끝나면 Claude Code를 다시 시작하고 「이 사업계획서 심사위원처럼 검토해줘」처럼 말하면 됩니다.
 
+### Claude Code 플러그인으로 설치
+
+저장소를 내려받지 않고 Claude Code 안에서 아래 두 줄로도 설치할 수 있습니다.
+
+```
+/plugin marketplace add SaintEvilKim/claude-skills
+/plugin install business-plan-reviewer@saintevilkim-skills
+```
+
+플러그인으로 설치하면 설치 질문과 설치 영수증이 없습니다. 위 `python install.py`로 이미 설치했다면 둘 중 하나만 쓰십시오. 같은 스킬 묶음 안내는 [claude-skills](https://github.com/SaintEvilKim/claude-skills)에 있습니다.
+
 ### claude.ai
 
 아래 명령으로 `dist/`에 업로드용 zip을 만들어 스킬로 올립니다.
