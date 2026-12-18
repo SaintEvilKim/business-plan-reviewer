@@ -144,8 +144,6 @@ A Korean-language Claude skill that reviews a drafted Korean government grant bu
 
 Install as a Claude Code plugin (`/plugin marketplace add SaintEvilKim/claude-skills`, then `/plugin install business-plan-reviewer@saintevilkim-skills`), with `python install.py` for Claude Code, or build a zip for claude.ai with `python tools/build_zip.py`.
 
+For writing a plan from scratch, see [oh-my-jiwon](https://github.com/SaintEvilKim/oh-my-jiwon).
+
 The skill instructions and outputs are in Korean. MIT licensed.
-
----
-
-**English summary.** A Claude skill that reviews a finished Korean government grant business plan from a judge's point of view before you submit it: checks every question against the official evaluation items, flags facts mixed with plans, unsourced or inconsistent numbers, risky claims, and the submission package, and drafts likely presentation questions and copy-ready fixes. It never invents scores, probabilities, or grades without an official scoring table. For writing a plan from scratch, see [oh-my-jiwon](https://github.com/SaintEvilKim/oh-my-jiwon).
